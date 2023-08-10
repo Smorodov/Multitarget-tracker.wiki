@@ -29,11 +29,11 @@ The base examples (you can change parameters and use advanced options):
 `MultitargetTracker.exe ../../data/atrium.avi -e=7 -a=0 -o=res_tensorrt_yolo.mp4`
 
 7. CarsCounting example works with:
-* YOLO network and Darknet backend (build project with -DBUILD_CARS_COUNTING=ON -DBUILD_YOLO_LIB=ON): -inf=darknet
-* any NN and opencv_dnn backend: -inf=ocvdnn
-YOLO weights you must download manually and set paths to cfg and weight file in CarsCounting.cpp in CarsCounting::InitTracker method. Lines configuration in cars_counting/main.cpp by cars_counting.AddLine:
+* YOLO network and TensorRT or Darknet backend (build project with -DBUILD_CARS_COUNTING=ON -DBUILD_YOLO_LIB=ON -DBUILD_YOLO_TENSORRT=ON)
+* any NN and opencv_dnn backend
+YOLO weights you must download manually and set paths to cfg and weight file in [settings.ini](https://github.com/Smorodov/Multitarget-tracker/blob/master/data/settings.ini) file. Lines configuration is in [geo_bind.ini](https://github.com/Smorodov/Multitarget-tracker/blob/master/data/map/geo_bind.ini)
 
-`CarsCounting.exe video_with_traffic.mp4 -o=cars_count_speed.avi -w="../../data/yolov3.weights" -c="../../data/yolov3.cfg" -n="../../data/coco.names" -inf=darknet`
+`MultitargetTracker.exe video_with_traffic.mp4 -e=7 --geo_bind=map/geo_bind.ini --settings=settings.ini -o=cars_count_speed.avi`
 
 8. AsyncDetector also works with YOLO network and Darknet backend (build project with -DBUILD_ASYNC_DETECTOR=ON -DBUILD_YOLO_LIB=ON). YOLO weights you must download manually and set paths to cfg and weight file in AsyncDetector.cpp in AsyncDetector::CaptureThread method:
 
