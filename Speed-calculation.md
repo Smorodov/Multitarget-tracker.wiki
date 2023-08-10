@@ -9,7 +9,7 @@
 ![Pillar on map](https://github.com/Smorodov/Multitarget-tracker/blob/master/data/map/manual/photo_2023-08-10_09-44-05.jpg)
 
 5. Open or create geo_bind.ini text file with any text editor and write values to the first binding pair
-![https://github.com/Smorodov/Multitarget-tracker/blob/master/data/map/manual/text_editor1.png](Write to config)
+![Write to config](https://github.com/Smorodov/Multitarget-tracker/blob/master/data/map/manual/text_editor1.png)
 
 6. Repeate 3 times steps 2-5 and create 4 bindings points.
 ![All  points](https://github.com/Smorodov/Multitarget-tracker/blob/master/data/map/manual/france_bind.jpg)
